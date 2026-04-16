@@ -1,0 +1,17 @@
+node_modules/
+.next/
+__pycache__/
+*.pyc
+venv/
+.env
+.idea/
+.vscode/
+frontend/node_modules/
+frontend/.next/
+frontend/.env*
+backend/.env
+backend/__pycache__/
+backend/venv/
+backend/uploads/
+backend/alembic/versions/*.pyc
+backend/celerybeat-schedule

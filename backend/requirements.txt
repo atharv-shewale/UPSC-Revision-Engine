@@ -1,0 +1,60 @@
+# ── Core Framework ──────────────────────────────────
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.4
+pydantic-settings==2.7.1
+python-multipart==0.0.20
+email-validator==2.2.0
+
+# ── Database ────────────────────────────────────────
+sqlalchemy[asyncio]==2.0.36
+asyncpg==0.30.0
+alembic==1.14.1
+psycopg2-binary==2.9.10
+
+# ── Auth ────────────────────────────────────────────
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+bcrypt==4.2.1
+
+# ── Celery & Redis ──────────────────────────────────
+celery[redis]==5.4.0
+redis==5.2.1
+
+# ── Data Ingestion ──────────────────────────────────
+beautifulsoup4==4.12.3
+newspaper3k==0.2.8
+feedparser==6.0.11
+pdfminer.six==20240706
+pytesseract==0.3.13
+Pillow==11.1.0
+requests==2.32.3
+aiohttp==3.11.11
+
+# ── NLP ─────────────────────────────────────────────
+spacy==3.8.3
+nltk==3.9.1
+transformers==4.47.1
+torch==2.5.1
+keybert==0.8.5
+
+# ── Vector Store & Embeddings ───────────────────────
+qdrant-client==1.12.1
+sentence-transformers==3.3.1
+
+# ── Knowledge Graph ─────────────────────────────────
+neo4j==5.27.0
+
+# ── LLM & RAG ──────────────────────────────────────
+langchain==0.3.14
+langchain-community==0.3.14
+
+# ── PDF Generation ──────────────────────────────────
+reportlab==4.2.5
+markdown==3.7
+
+# ── Utilities ───────────────────────────────────────
+python-dotenv==1.0.1
+httpx==0.28.1
+tenacity==9.0.0
+structlog==24.4.0
